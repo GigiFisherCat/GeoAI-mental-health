@@ -1,1 +1,1 @@
-# GeoAI-mental-health
+https://gigifishercat.github.io/GeoAI-mental-health/
